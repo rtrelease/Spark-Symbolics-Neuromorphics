@@ -1,6 +1,6 @@
 # Spark-Symbolics + Neuromorphics
 
-### Integrating Symbolic AI Programming and Neuromorphic Computing for Edge Labs with NVIDIA DGX Spark 
+### Integrating Symbolic AI Programming and Neuromorphic Computing for Edge Labs with Nvidia DGX Spark 
 
 ![image](https://github.com/user-attachments/assets/de9fc61e-23be-400a-b353-84b0026eaa94)
 
