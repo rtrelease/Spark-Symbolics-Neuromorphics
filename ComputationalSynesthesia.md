@@ -1,5 +1,8 @@
 ### What is Computational Synesthesia?
 
+ - [Qwen4-Thor](https://github.com/rtrelease/Spark-Symbolics-Neuromorphics/blob/main/chat-Qwen4-Thor-%F0%9F%A7%A0ComputationalSynesthesiaExplained.md)
+
+
  - [Gemma4-Spark](https://github.com/rtrelease/RapidEyeTechnology/blob/master/chat-Gemma4-31-Spark-Computational-Synesthesia-Explained%F0%9F%A7%A0.md)
 
  - [Gemma4-Thor](https://github.com/rtrelease/RapidEyeTechnology/blob/master/chat-Gemma4-Thor-ComputationalSynesthesia3.md)
